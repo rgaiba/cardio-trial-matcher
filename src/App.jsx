@@ -213,14 +213,16 @@ export default function App() {
         </p>
         <p className="footer-credit small muted">
           Created by{' '}
+          <a href="https://rahulgaibamd.com/">Rahul Gaiba, MD</a>
+          {' ('}
           <a
             href="https://orcid.org/0000-0002-3256-1860"
             target="_blank"
             rel="noreferrer"
           >
-            Rahul Gaiba, MD
+            ORCID
           </a>
-          , Bayhealth Medical Center, Dover, Delaware. Released under the MIT License.
+          ), Bayhealth Medical Center, Dover, Delaware. Released under the MIT License.
           {' '}
           <a
             href="https://doi.org/10.5281/zenodo.19803459"
